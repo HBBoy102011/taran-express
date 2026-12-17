@@ -75,8 +75,8 @@ mobile/
 
 ```bat
 py test_smoke.py
-py _meta_test.py
-py _shot.py
+py tests/test_meta.py
+py tools/_shot.py
 py mobile/make_mobile.py
 ```
 
