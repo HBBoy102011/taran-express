@@ -13,10 +13,11 @@ os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 os.environ.setdefault("PYGAME_HIDE_SUPPORT_PROMPT", "1")
 
 import pygame
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import game
 import progression as P
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_docshots")
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "_docshots")
 os.makedirs(OUT, exist_ok=True)
 
 _requests = collections.deque()

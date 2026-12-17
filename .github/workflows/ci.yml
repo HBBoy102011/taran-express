@@ -24,4 +24,4 @@ jobs:
         run: python test_smoke.py
 
       - name: Meta test
-        run: python _meta_test.py
+        run: python tests/test_meta.py

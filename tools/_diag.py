@@ -1,6 +1,8 @@
 import os, json, tempfile, threading, time
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 import pygame, game, progression as P
 game.run_intro = lambda: None
 tmp = os.path.join(tempfile.gettempdir(), "pc_diag_save.json")

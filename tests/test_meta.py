@@ -1,6 +1,8 @@
-﻿import os, json, tempfile
+import os, json, tempfile
 os.environ.setdefault("SDL_VIDEODRIVER","dummy")
 os.environ.setdefault("SDL_AUDIODRIVER","dummy")
+import sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pygame, game, progression as P, prog_ui as UI
 
 s = game.new_save()
